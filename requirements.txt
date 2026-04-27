@@ -1,0 +1,11 @@
+# Core (used by every script)
+torch>=2.0           # tested with 2.0.1 + CUDA 11.7
+torchvision>=0.15    # tested with 0.15.2
+Pillow>=9            # tested with 11.3.0
+
+# YOLO scripts (detect_duplicates_yolo.py, verify_with_yolo.py)
+ultralytics>=8.3     # tested with 8.3.21
+
+# Optional — only needed for analyze/compare_models.py if you want to
+# benchmark CLIP against ResNet50/DINOv2. Skip for the main pipeline.
+open_clip_torch>=3.0 # tested with 3.3.0
